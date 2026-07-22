@@ -23,7 +23,7 @@
 3.  Reusable Components
 4.  Bootstrap styling
 
-# **H1 Lisence** Copyright 
+# **H1 Lisence** Copyright
 
 # 2026  KELVIN KARIUKI
 
